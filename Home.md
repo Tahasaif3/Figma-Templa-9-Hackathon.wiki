@@ -6,8 +6,9 @@ The **Figma Template 9 Hackathon** is a comprehensive web application designed f
 
 The project is ideal for hackathons, showcasing a restaurant business, or using as a personal portfolio project.  
 
-### Live Demo  
-Access the live version of the project here: [[Figma Template 9 Hackathon](https://figma-template-9-hackathon.vercel.app/)](https://figma-template-9-hackathon.vercel.app/).  
+## 🌐 Live Demo
+
+Check out the live demo: [Elite Restaurant Website](https://figma-template-9-hackathon.vercel.app/)
 
 ---
 
